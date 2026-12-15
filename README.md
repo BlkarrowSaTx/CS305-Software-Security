@@ -37,7 +37,7 @@ I found the following useful and would use again:
 - Keytool to create keystores and certificates 
 - MessageDigest and SecureRandom classes, rather than trying to write my own equivalent functionality
 - Various properties in application.properties to control SSL 
-- Relevant NIST publications, FIPS 180-4, 197 and 203, and RFC 8446, describing currently recommended algorithms \
+- Relevant NIST publications, FIPS 180-4, 197 and 203, and RFC 8446, describing currently recommended algorithms (\)
 
 I would continue to practice escape outputs, fail without leaking details, avoid hard-coding sensitive information, make minimal scope changes, and re-test thoroughly after amending code.
 
