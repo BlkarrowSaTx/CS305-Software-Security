@@ -45,4 +45,6 @@ I would continue to practice escape outputs, fail without leaking details, avoid
 
 The Practices for Secure Software report contained in this repository demonstrates an ability to select appropriate encryption techniques and describe why they are suitable, create a certificate and amend an application to use it to provide SSL, amend an application to calculate a SHA-256 checksum, use OWASP Dependency-Check, inspect code for security defects, and prepare a suitable report for the client.
 
-This would be a good example to discuss in an interview of taking an application through all stages of secure development: reviewing what was in place, making and implementing recommendations, testing, and writing up my findings. I would therefore be demonstrating that I see security as something to consider throughout my role.
+This would be a good example to discuss in an interview of taking an application through all stages of secure development: reviewing what was in place, making and implementing recommendations, testing, and writing up my findings. I would therefore be demonstrating that I see security as something to consider throughout my role. 
+
+
