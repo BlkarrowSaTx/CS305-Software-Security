@@ -34,10 +34,10 @@ Having made relatively few and limited changes to the original application, and 
 
 I found the following useful and would use again:
 - OWASP Dependency-Check plugin for Maven 
-- keytool to create keystores and certificates 
+- Keytool to create keystores and certificates 
 - MessageDigest and SecureRandom classes, rather than trying to write my own equivalent functionality
-- various properties in application.properties to control SSL 
-- relevant NIST publications, FIPS 180-4, 197 and 203, and RFC 8446, describing currently recommended algorithms
+- Various properties in application.properties to control SSL 
+- Relevant NIST publications, FIPS 180-4, 197 and 203, and RFC 8446, describing currently recommended algorithms
 I would continue to practice escape outputs, fail without leaking details, avoid hard-coding sensitive information, make minimal scope changes, and re-test thoroughly after amending code.
 
 ## What would I show future employers? 
